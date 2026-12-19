@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Content Strategy Agent",
+  "description": "AI Content Strategy Agent powered by Hindsight persistent memory to remember published content, audience engagement, and brand voice so strategies improve over time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
